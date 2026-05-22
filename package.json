@@ -1,0 +1,14 @@
+{
+  "name": "tournament-bot",
+  "version": "1.0.0",
+  "description": "Discord Tournament Registration Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
